@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Growth</string>
+    <string name="tab_growth">Growth</string>
+    <string name="tab_track">Track</string>
+    <string name="tab_analytics">Analytics</string>
+    <string name="tab_history">History</string>
+    <string name="settings">Settings</string>
+    <string name="log_action">Log</string>
+    <string name="widget_label">Growth heatmap</string>
+    <string name="widget_description">Your daily activity grid and streak count</string>
+    <string name="widget_streak_label">day streak</string>
+</resources>
